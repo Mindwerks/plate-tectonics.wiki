@@ -1,5 +1,3 @@
-# Roadmap
-
 Make the process repeatable across platforms (given a seed it should have always the same results)he 
 To do that we first need to make the code testable.
 To make it testable we need to refactor it and make it more comprehensible.
